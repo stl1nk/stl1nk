@@ -1,4 +1,4 @@
-Hi, I am Sviatoslav
+Hello, I am Sviatoslav
 
 I am a 16-year-old Python developer based in Germany with a focus on backend development and Telegram bot creation. I have experience building Telegram bots using the Aiogram framework with relational databases and I am currently expanding my skills in Django and web development.
 
