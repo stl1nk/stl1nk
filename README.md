@@ -11,8 +11,8 @@ My primary programming language is Python. I work with frameworks such as Aiogra
 Languages
 Ukrainian – native
 Russian – native
-English – B1
-German – B1
+English – B2
+German – B2
 
 Projects
 msi-bot is a Telegram bot developed for MSI Gaming Ukraine and used as a demonstration project.
