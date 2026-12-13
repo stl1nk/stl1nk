@@ -21,4 +21,4 @@ weather-api-bot is a Telegram bot that provides current weather data, wind speed
 
 Contact
 Telegram: @stl1nkk
-Email: stlink2009@email.com
+Email: stlink2009@gmail.com
